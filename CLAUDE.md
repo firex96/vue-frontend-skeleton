@@ -39,7 +39,7 @@
 | `tests/unit` · `tests/component` · `tests/e2e`                 | 테스트 3분류                                                                                                                                                             |
 | `tests/contract-cases.md`                                      | 두 프론트 스켈레톤 공통 계약 테스트 케이스 목록                                                                                                                          |
 | `lefthook.yml` · `scripts/install-hooks.mjs`                   | 커밋 전 훅(스테이징한 파일 lint·format). `pnpm install` 의 `postinstall` 이 이 디렉터리가 git 저장소 루트일 때만 설치한다                                                |
-| `.github/workflows/ci.yml`                                     | GitHub Actions 검증·빌드·실제 API E2E                                                                                                                                    |
+| `.github/workflows/ci.yml`                                     | GitHub Actions 검증·빌드·실제 API E2E (전체 SHA 고정)                                                                                                                    |
 
 - Nuxt 자동 import 를 쓰지 않는다(`imports.autoImport: false`, `components.dirs: []`). 컴포넌트·컴포저블·Nuxt API 는 모두 명시적으로 import 한다(Nuxt API 는 `#imports`·`#app`·`#components`). 화면과 lib 모듈이 Nuxt 없이 컴포넌트 테스트로 돈다.
 - Nuxt 진입 계층(`app.vue`·`error.vue`·`layouts/`·`pages/`·`plugins/`·`middleware/`)은 `~/` 별칭으로, 컴포넌트와 TypeScript 모듈은 확장자를 붙인 상대 경로로, 테스트는 상대 경로로 import 한다.
