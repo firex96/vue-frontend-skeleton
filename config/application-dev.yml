@@ -1,0 +1,5 @@
+# 빌드 결과에 포함되는 공개 설정입니다. 비밀값을 넣지 마세요.
+app:
+  name: Frontend Skeleton
+api:
+  base-url: https://api-dev.example.invalid

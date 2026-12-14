@@ -1,0 +1,34 @@
+# Nuxt
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node
+node_modules
+
+# Logs
+logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env — 설정은 config/application-<profile>.yml 에서만 온다. .env 파일을 두지 않는다.
+.env
+.env.*
+
+# Playwright
+test-results
+playwright-report
+
+# IDE
+.idea
+
+.vscode
+*.key
+*.pem
+*.crt

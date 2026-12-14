@@ -1,0 +1,7 @@
+engineStrict: true
+allowBuilds:
+  esbuild: true
+  # Vue 3 전용이라 vue-demi(@tanstack/vue-query 의존성)의 전환 스크립트가 필요 없다.
+  vue-demi: false
+  # lefthook 의 postinstall 대신 postinstall 스크립트(scripts/install-hooks.mjs)가 훅을 설치한다.
+  lefthook: false

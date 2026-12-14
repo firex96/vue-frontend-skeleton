@@ -1,0 +1,10 @@
+# 커밋 전 — 스테이징한 파일에만 lint·format 을 돌린다. 전체 확인은 푸시 전에 `pnpm verify` 로 한다.
+pre-commit:
+  parallel: true
+  commands:
+    lint:
+      glob: '*.{ts,js,mjs,vue}'
+      run: pnpm exec eslint --no-warn-ignored {staged_files}
+    format:
+      glob: '*.{ts,js,mjs,vue,json,yml,yaml,md,css,html}'
+      run: pnpm exec prettier --check --ignore-unknown {staged_files}
