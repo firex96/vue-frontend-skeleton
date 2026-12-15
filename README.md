@@ -6,7 +6,7 @@
 
 템플릿의 소스만 새 디렉터리에 복사하고 `git init -b main`으로 시작한다. `package.json`의 이름과 각 `config/application-*.yml`의 앱 이름과 API 주소를 프로젝트에 맞춘다. `private: true`는 npm 게시를 방지한다.
 
-Node 24와 pnpm 12.15.0을 사용한다. 백엔드는 별도 터미널에서 해당 README에 따라 JDK 21, Docker Compose, local 프로필로 실행한다. `MFA_SECRET_ENCRYPTION_KEY`는 백엔드 전용으로 저장소 밖에 보관하고 같은 DB를 쓸 때는 유지한다.
+Node 24와 pnpm 12.15.0을 사용한다. 백엔드는 별도 터미널에서 공개 API 저장소의 해당 리비전 README에 명시된 JDK와 Docker Compose를 사용해 local 프로필로 실행한다. `MFA_SECRET_ENCRYPTION_KEY`는 백엔드 전용으로 저장소 밖에 보관하고 같은 DB를 쓸 때는 유지한다.
 
 ```sh
 pnpm install --frozen-lockfile
